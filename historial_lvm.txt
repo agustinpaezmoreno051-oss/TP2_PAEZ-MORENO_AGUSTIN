@@ -1,0 +1,85 @@
+    1  cd
+    2  mkdir repogit
+    3  cd repogit
+    4  git clone git@github.com:agustinpaezmoreno051-oss/TP_AYSO.git
+    5  pwd
+    6  cd TP_AYSO
+    7  pwd
+    8  ssh-keygen -t ed25519
+    9  cat ~/.ssh/*.pub
+   10  ssh-keygen -t ed25519
+   11  cat ~/.ssh/*.pub
+   12  cat ~/.ssh/id_ed25519.pub
+   13  cd ~/repogit
+   14  git clone git@github.com:agustinpaezmoreno051-oss/TP_AYSO.git
+   15  cd ~/repogit/TP_AYSO
+   16  cat /etc/os-release
+   17  grep HOME_URL /etc/os-release
+   18  grep -i home_url /etc/os-release
+   19  grep -i home_url /etc/os-release > datos_url.txt
+   20  ls
+   21  cat datos_url.txt
+   22  whoami
+   23  echo "Usuario=$(whoami)" > datos_usuario.txt
+   24  cat datos_usuario.txt
+   25  cd ~/repogit/TP_AYSO
+   26  git add .
+   27  git config --global user.email "agustinpaezmoreno051@gmail.com"
+   28  git config --global user.name "Agustin"
+   29  git commit -m "ADD: agregado 1er ejercicio sobre datos_usuario.txt"
+   30  git push
+   31  grep "model name" /proc/cpuinfo | head -n1 >> datos_usuario.txt
+   32  cat datos_usuario.txt
+   33  git add .
+   34  git commit -m "feat: Añadiendo información de CPU"
+   35  git push
+   36  cat <<EOF >> README.md
+   37  Alumno: Agustin
+   38  Email: agustinpaezmoreno051@gmail.com
+   39  EOF
+   40  cat README.md
+   41  git add README.md
+   42  git commit -m "ADD: README con datos del alumno"
+   43  git push
+   44  cd ~/repogit/TP_AYSO
+   45  mkdir -p estructura/correo estructura/clientes estructura/proveedores
+   46  ls -R
+   47  git add .
+   48  git commit -m "ADD: estructura de carpetas"
+   49  git push
+   50  nano script_dir.sh
+   51  chmod +x script_dir.sh
+   52  ./script_dir.sh
+   53  git add .
+   54  git commit -m "ADD: script de creación de estructura"
+   55  git push
+   56  cd ~/repogit/TP_AYSO
+   57  history -a
+   58  tree
+   59  lsblk
+   60  sudo pvcreate /dev/sdb
+   61  sudo vgcreate vg_tp2 /dev/sdb
+   62  sudo vgs
+   63  sudo lvcreate -L 1G -n lv_tp2 vg_tp2
+   64  sudo lvs
+   65  sudo mkfs.ext4 /dev/vg_tp2/lv_tp2
+   66  sudo mkdir /mnt/tp2
+   67  sudo mount /dev/vg_tp2/lv_tp2 /mnt/tp2
+   68  df -h
+   69  sudo pvs > pvs.txt
+   70  sudo vgs > vgs.txt
+   71  sudo lvs > lvs.txt
+   72  pwd
+   73  ls
+   74  cd repogit
+   75  pwd
+   76  git status
+   77  cd ~
+   78  osboxes@osboxes:~$
+   79  find ~ -name ".git" -type d
+   80  cd ~/repogit/TP2_PAEZ-MORENO_AGUSTIN
+   81  git status
+   82  cp ~/pvs.txt .
+   83  cp ~/vgs.txt .
+   84  cp ~/lvs.txt .
+   85  history > historial_lvm.txt

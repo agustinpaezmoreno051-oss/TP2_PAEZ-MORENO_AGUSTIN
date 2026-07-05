@@ -1,0 +1,2 @@
+  PV         VG     Fmt  Attr PSize  PFree   
+  /dev/sdb   vg_tp2 lvm2 a--  <2.00g 1020.00m
